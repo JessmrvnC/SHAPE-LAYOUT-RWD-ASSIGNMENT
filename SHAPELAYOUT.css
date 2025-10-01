@@ -1,0 +1,133 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background:linear-gradient(to right, #75ff48, #ffaf71);
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      border: 2px solid #000;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(to right, #721e1e, #3e2a98);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #444;
+    }
+
+    nav a:hover {
+      background: #555;
+    }
+
+    /* Sections */
+    .hero {
+      background:linear-gradient(to right, #00335a, #006a2e);
+      padding: 50px;
+      text-align: center;
+      color: white;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .main, .sidebar {
+      padding: 20px;
+      background:linear-gradient(to right, #0a0cb5, rgb(106, 14, 14));
+      text-align: center;
+    }
+
+    /* Circles grid */
+    .circle-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 20px;
+      align-items: center;
+    }
+
+    .circle-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .circle {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(to left, green, red);
+      flex-wrap: wrap;
+    }
+
+    /* Call to action */
+    .cta {
+      background:linear-gradient(to right, #005190, #5e0050);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(to left, #420303, #870f7f);
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* Responsive Layout */
+    @media (min-width: 768px) {
+      nav {
+        flex-direction: row;
+        justify-content: center;
+      }
+
+      nav a {
+        border-bottom: none;
+        border-right: 1px solid #444;
+      }
+
+      .content {
+        flex-direction: row;
+      }
+
+      .main, .sidebar {
+        flex: 1;
+      }
+    }
